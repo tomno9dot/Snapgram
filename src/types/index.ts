@@ -1,3 +1,14 @@
+import * as React from "react";
+
+export type IContextType = {
+    user: IUser;
+    isLoading: boolean;
+    setUser: React.Dispatch<React.SetStateAction<boolean>>;
+    setIsAuthenticated: React.Dispatch<React.SetStateAction<boolean>>;
+    checkAuthUser: () => Promise<void>;
+
+}
+
 export type INavLink = {
     imgURL: string;
     route: string;
